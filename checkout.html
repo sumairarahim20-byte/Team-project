@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Cozy Bakers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="nav-container">
+            <a href="products.html" class="logo">
+                <i class="fa-solid fa-cake-candles"></i> Cozy <span>Bakers</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="products.html" class="nav-link">Menu</a>
+                <a href="locations.html" class="nav-link">Locations</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>Bag</span>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Back Button -->
+        <a href="cart.html" class="btn-secondary" style="margin-bottom: 1.5rem; display: inline-flex;">
+            <i class="fa-solid fa-arrow-left"></i> Back to Bag
+        </a>
+
+        <div class="section-header" style="margin-bottom: 1.5rem;">
+            <h1 class="main-heading">Checkout Details</h1>
+            <p style="color: var(--text-gray); font-size: 0.9rem;">Please enter your delivery details to place the order.</p>
+        </div>
+
+        <div class="checkout-layout" style="max-width: 600px; margin: 0 auto;">
+            <form id="checkoutForm" class="checkout-form" onsubmit="handleCheckout(event)" style="background: var(--bg-card); border: 1px solid var(--border-color); padding: 2rem; border-radius: 12px;">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="fullName" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phoneNumber" required placeholder="03XXXXXXXXX">
+                </div>
+                <div class="form-group">
+                    <label>Delivery Address</label>
+                    <textarea id="deliveryAddress" rows="3" required placeholder="House #, Street, Area, City"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <select id="paymentMethod">
+                        <option value="cod">Cash on Delivery (COD)</option>
+                        <option value="card">Credit / Debit Card</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; padding: 0.9rem; font-size: 1rem; margin-top: 1rem;">Place Order</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

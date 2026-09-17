@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Cozy Bakers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="nav-container">
+            <a href="products.html" class="logo">
+                <i class="fa-solid fa-cake-candles"></i> Cozy <span>Bakers</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="products.html" class="nav-link">Menu</a>
+                <a href="locations.html" class="nav-link">Locations</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>Bag</span>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <a href="products.html" class="btn-secondary" style="margin-bottom: 2rem;">
+            <i class="fa-solid fa-arrow-left"></i> Back to Menu
+        </a>
+        
+        <div id="productDetailsContainer" class="product-details-layout">
+            <!-- Dynamically loaded via index.js -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none; padding:0;">
+                <p>&copy; 2026 Cozy Bakers. Student Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

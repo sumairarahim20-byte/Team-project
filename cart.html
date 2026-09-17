@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Bag - Cozy Bakers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="nav-container">
+            <a href="products.html" class="logo">
+                <i class="fa-solid fa-cake-candles"></i> Cozy <span>Bakers</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="products.html" class="nav-link">Menu</a>
+                <a href="locations.html" class="nav-link">Locations</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-btn active">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>Cart</span>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="section-header">
+            <h1 class="main-heading">Your Shopping Bag</h1>
+            <p style="color: var(--text-gray); font-size: 0.9rem;">Review your selected items before checkout.</p>
+        </div>
+
+        <div id="cartContainer" class="cart-layout">
+            <!-- Dynamically loaded via index.js -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none; padding:0;">
+                <p>&copy; 2026 Cozy Bakers. Student Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
